@@ -1,0 +1,51 @@
+========================================================================
+STRUCTURAL-EQUIVALENT ISOTROPIC J2 MATERIAL CALIBRATION (FFF NEAT PLA)
+========================================================================
+Material       : Neat Polylactic Acid (PLA), 1.75 mm filament (Elegoo)
+Print Settings : 0.40 mm nozzle, T_n = 210 C, T_b = 60 C, h_l = 0.20 mm,
+                 100% alternating [+/-45 deg] infill, v_p = 80 mm/s
+Units          : mm, N, MPa, tonne (consistent Abaqus mm-N-tonne system)
+
+1. ELASTIC & PHYSICAL PROPERTIES
+------------------------------------------------------------------------
+Apparent Density (rho)  : 1.233e-9 tonne/mm^3  (1.233 g/cm^3; 99.46% solid)
+Effective Modulus (E)   : 1150.0 MPa           (absorbs crosshead & raster-interface compliance)
+Poisson's Ratio (nu)    : 0.30
+
+2. BASELINE J2 SOFTENING PLASTICITY CARD (*Plastic, Circle-Calibrated)
+------------------------------------------------------------------------
+True Stress (MPa)   True Plastic Strain (-)   Segment Slope (MPa)
+52.00               0.0000                    --- (Initial yield)
+43.00               0.1630                    -55.21
+35.50               0.3570                    -38.66
+28.00               0.5980                    -31.12
+
+*Material, name=PLA_MAT
+*Density
+1.233000e-09,
+*Elastic
+1150.0, 0.30
+*Plastic
+52.000, 0.0000
+43.000, 0.1630
+35.500, 0.3570
+28.000, 0.5980
+
+3. ZERO-HOURGLASS C3D8 RE-HARDENING VERIFICATION CARD
+------------------------------------------------------------------------
+Restoring a Circle-anchored late-strain orientation-hardening branch at
+the final knot (39.5 MPa at eps_pl = 0.598) eliminates the C3D8R hourglass
+compensation effect and transfers blindly from Circle (205.44 J, +1.58%)
+to Square (EA = 207.68 J, -1.88%; P_peak = 29.61 kN, +1.67%) in
+Abaqus/Standard (*Static, C3D8, 0.00% HG):
+
+*Plastic
+52.000, 0.0000
+43.000, 0.1630
+35.500, 0.3570
+39.500, 0.5980
+
+4. CONTACT & FRICTION
+------------------------------------------------------------------------
+Platen/Pin Interface : Hard normal contact + Coulomb friction mu = 0.20
+                       (Sensitivity check at mu = 0.05 shifts EA by -0.01%)

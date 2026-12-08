@@ -1,0 +1,12 @@
+model,solver,element,ALLWK_J,ALLIE_J,ALLPD_J,ALLAE_J,KE_over_IE_pct,AE_over_IE_pct,SD_over_IE_pct
+Circle (C3D8R),Abaqus/Explicit,C3D8R,197.39,197.38,185.01,7.23,0.0235,3.67,0.0
+Square (C3D8R),Abaqus/Explicit,C3D8R,203.15,203.15,185.5,12.39,0.0087,6.1,0.0
+45° Cross (C3D8R),Abaqus/Explicit,C3D8R,207.93,206.82,185.92,14.72,0.0139,7.12,0.0
+Clover (C3D8R),Abaqus/Explicit,C3D8R,205.41,205.3,184.62,14.61,0.0123,7.12,0.0
+Circle (Exp. C3D8),Abaqus/Explicit,C3D8,188.97,188.84,184.14,0.0,0.0235,0.0,0.0
+Square (Exp. C3D8),Abaqus/Explicit,C3D8,189.26,188.61,183.73,0.0,0.0087,0.0,0.0
+45° Cross (Exp. C3D8),Abaqus/Explicit,C3D8,195.88,193.54,187.56,0.0,0.0313,0.0,0.0
+Clover (Exp. C3D8),Abaqus/Explicit,C3D8,187.33,187.02,182.04,0.0,0.0123,0.0,0.0
+Circle (Imp. C3D8 Base),Abaqus/Standard,C3D8,187.93,188.46,180.92,0.0,0.0,0.0,0.085
+Circle (Imp. C3D8 Re-hard.),Abaqus/Standard,C3D8,205.44,205.89,197.65,0.0,0.0,0.0,0.337
+Square (Imp. C3D8 Blind),Abaqus/Standard,C3D8,207.68,209.83,201.44,0.0,0.0,0.0,0.079
