@@ -8,9 +8,9 @@
 ## Overview
 This repository provides a reproducible **experimental–numerical validation benchmark** for monolithic 3D-printed (FFF PLA) discrete-pin sandwich cores subjected to quasi-static flatwise compression (`45%` nominal core strain, `H0 = 20.0 mm`).
 
-It accompanies an ongoing research manuscript investigating out-of-plane crushing mechanics, inelastic column/torsional buckling, cross-sectional topology screening (14 equal-volume profiles), polymeric foam hybridization, and equal-mass tapered frusta (`H = 40.0 mm`).
+It accompanies an ongoing research manuscript investigating flatwise crushing mechanics, cross-shape calibration transfer, deformable-facesheet energy partitioning, analytical energy bounds, and post-yield torsional buckling across four equal-area FFF-printed PLA pin sandwich cores (`Circle`, `Square`, `45° Cross`, and `Clover`).
 
-- **Tools & Stack:** Abaqus/Explicit, Abaqus/Standard (`*Static, nlgeom=YES`), Python (`NumPy`, `Pandas`, `Matplotlib`), SolidWorks, WDW-300E Universal Testing Machine (300 kN Class 0.5)
+- **Tools & Stack:** Abaqus/Explicit, Abaqus/Standard (`*Static, nlgeom=YES`), Python (`NumPy`, `Pandas`, `Matplotlib`), SolidWorks, WDW-300E Universal Testing Machine (300 kN Class 1, Transcell DBSL-SJ-30t load cell)
 - **Key Mechanics:** Large-strain J2 plasticity & softening/re-hardening, reduced- vs. full-integration element audits (`C3D8R` vs. `C3D8`), general self-contact, quasi-static energy balance (`ALLKE/ALLIE`), and specific energy absorption (`SEA`)
 
 > **Publication Notice:** The accompanying journal manuscript is currently under peer review. This repository releases the **representative circular-pin validation benchmark**, datacheck-verified runnable Abaqus input decks, material calibration cards, and reproducible Python post-processing scripts. The complete 12-specimen experimental dataset and full parametric FE suites will be released upon publication.
